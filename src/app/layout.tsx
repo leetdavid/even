@@ -9,8 +9,15 @@ import { Toaster } from "@/components/ui/sonner";
 import { ThemeProvider } from "@/components/theme-provider";
 
 export const metadata: Metadata = {
-  title: "Even",
-  description: "Split expenses evenly with friends",
+  metadataBase: new URL("https://even.eslee.io"),
+  title: {
+    default: "Even: split expenses with friends, free and open source",
+    template: "%s - Even",
+  },
+  description:
+    "Split rent, trips and dinners with friends and roommates. Even tracks who paid, works out who owes whom, and is free and open source.",
+  alternates: { canonical: "./" },
+  openGraph: { siteName: "Even", type: "website", url: "./" },
   icons: [{ rel: "icon", url: "/favicon.ico" }],
 };
 

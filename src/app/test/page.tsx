@@ -1,4 +1,7 @@
+import { type Metadata } from "next";
 import { SignInButton, SignedIn, SignedOut, UserButton } from "@clerk/nextjs";
+
+export const metadata: Metadata = { robots: { index: false } };
 
 export default function TestPage() {
   return (
