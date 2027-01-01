@@ -14,9 +14,20 @@ import {
   ArrowRight,
 } from "lucide-react";
 
+const website = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Even",
+  url: "https://even.eslee.io",
+};
+
 export default function LandingPage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-[#2e026d] to-[#15162c] text-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(website) }}
+      />
       {/* Hero Section */}
       <section className="container mx-auto px-4 py-20 text-center">
         <div className="mx-auto max-w-4xl space-y-8">
